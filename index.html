@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Maestro | Fabricio Quillupangui</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primario: #007bff;
+            --secundario: #6f42c1;
+            --exito: #28a745;
+            --oscuro: #0f172a;
+            --fondo: #020617;
+            --gris-suave: #1e293b;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--fondo);
+            color: #f8fafc;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+        }
+
+        .contenedor { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+
+        header { text-align: center; margin-bottom: 50px; }
+        header h1 { font-size: 3rem; font-weight: 900; color: #fff; text-transform: uppercase; letter-spacing: -1px; }
+        header p { color: var(--primario); font-weight: 700; letter-spacing: 2px; margin-top: 10px; }
+
+        .titulo-seccion { 
+            font-size: 1.8rem; 
+            margin: 50px 0 25px; 
+            padding-left: 15px; 
+            border-left: 5px solid var(--primario); 
+            color: #fff;
+        }
+
+        /* GRID DE PROYECTOS */
+        .grid-proyectos { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+            gap: 20px; 
+        }
+
+        .tarjeta {
+            background: var(--gris-suave);
+            border-radius: 15px;
+            padding: 25px;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .tarjeta:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.5); border-color: var(--primario); }
+        .tarjeta h3 { margin-bottom: 10px; font-size: 1.1rem; color: #fff; }
+        .tarjeta p { font-size: 0.85rem; color: #94a3b8; margin-bottom: 20px; }
+
+        .etiqueta {
+            font-size: 0.65rem;
+            background: rgba(255,255,255,0.1);
+            padding: 4px 10px;
+            border-radius: 5px;
+            margin-bottom: 12px;
+            display: inline-block;
+            font-weight: bold;
+            color: var(--primario);
+        }
+
+        .btn {
+            padding: 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            text-align: center;
+            transition: 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .btn-azul { background: var(--primario); color: #fff; }
+        .btn-morado { background: var(--secundario); color: #fff; }
+        .btn-verde { background: var(--exito); color: #fff; }
+        .btn:hover { opacity: 0.9; transform: scale(1.02); }
+
+        /* SECCIÓN VIDEOS (BIBLIOTECA) */
+        .seccion-videos {
+            background: var(--oscuro);
+            border-radius: 20px;
+            padding: 30px;
+            margin-top: 60px;
+            border: 1px solid var(--secundario);
+        }
+
+        .grid-biblioteca {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 25px;
+        }
+
+        .lista-reproduccion {
+            max-height: 450px;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        .item-video {
+            background: var(--gris-suave);
+            padding: 12px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+            border: 1px solid transparent;
+        }
+
+        .item-video:hover { background: var(--secundario); }
+        .item-video a { color: #fff; text-decoration: none; font-size: 0.85rem; font-weight: 600; display: block; }
+
+        .visor-estatico {
+            background: #000;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px dashed var(--secundario);
+            padding: 40px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .grid-biblioteca { grid-template-columns: 1fr; }
+            header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <header>
+            <h1>FABRICIO QUILLUPANGUI</h1>
+            <p>PORTAFOLIO DE DESARROLLO DE APLICACIONES</p>
+        </header>
+
+        <h2 class="titulo-seccion">Proyectos y Deberes</h2>
+        <div class="grid-proyectos">
+            
+            <div class="tarjeta">
+                <div>
+                    <span class="etiqueta">DEBER 1</span>
+                    <h3>Sentencias de Control</h3>
+                    <p>Aplicación de estructuras condicionales y ciclos lógicos.</p>
+                </div>
+                <a href="https://fabricioquillupangui1.github.io/deber1_SentenciasdeControl_pva/" target="_blank" class="btn btn-azul">Ver Proyecto</a>
+            </div>
+
+            <div class="tarjeta">
+                <div>
+                    <span class="etiqueta">DEBER 2</span>
+                    <h3>Funciones</h3>
+                    <p>Desarrollo modular y reutilización de bloques de código.</p>
+                </div>
+                <a href="https://fabricioquillupangui1.github.io/deber2_Funciones_pva/" target="_blank" class="btn btn-azul">Ver Proyecto</a>
+            </div>
+
+            <div class="tarjeta">
+                <div>
+                    <span class="etiqueta">DEBER 3</span>
+                    <h3>POO</h3>
+                    <p>Programación Orientada a Objetos: Clases y Herencia.</p>
+                </div>
+                <a href="https://fabricioquillupangui1.github.io/deber3_Poo_pva/" target="_blank" class="btn btn-azul">Ver Proyecto</a>
+            </div>
+
+            <div class="tarjeta">
+                <div>
+                    <span class="etiqueta">LECCIÓN 1</span>
+                    <h3>Actuación en Clase</h3>
+                    <p>Ejercicios prácticos y resolución de problemas en aula.</p>
+                </div>
+                <a href="https://fabricioquillupangui1.github.io/leccion1_actuacionenclase_pva/" target="_blank" class="btn btn-azul">Ver Proyecto</a>
+            </div>
+
+            <div class="tarjeta">
+                <div>
+                    <span class="etiqueta">LECCIÓN 2</span>
+                    <h3>Figma y Diseño</h3>
+                    <p>Prototipado UI/UX y herramientas de diseño visual.</p>
+                </div>
+                <a href="https://fabricioquillupangui1.github.io/leccion2_figma_pva/" target="_blank" class="btn btn-azul">Ver Proyecto</a>
+            </div>
+
+            <div class="tarjeta">
+                <div>
+                    <span class="etiqueta">ARQUITECTURA</span>
+                    <h3>Consumo de APIs</h3>
+                    <p>Integración con Retrofit, MVVM, Dagger Hilt y Corrutinas.</p>
+                </div>
+                <a href="https://fabricioquillupangui1.github.io/comoConsumirAPI-sconRetrofitutilizandoMVVM-DaggerHiltyCorrutinas_pva/" target="_blank" class="btn btn-morado">Ver Proyecto</a>
+            </div>
+
+        </div>
+
+        <h2 class="titulo-seccion" style="border-color: var(--exito);">Examen Final e Integración</h2>
+        <div class="grid-proyectos">
+            
+            <div class="tarjeta" style="border: 1px solid var(--exito);">
+                <div>
+                    <span class="etiqueta" style="color: var(--exito);">FASE DOCUMENTAL</span>
+                    <h3>Documentación de Fases</h3>
+                    <p>Planificación integral: Análisis, Requisitos y Diseño de Solución.</p>
+                </div>
+                <a href="https://fabricioquillupangui1.github.io/examenfinal_fasesdeproyecto_pva/" target="_blank" class="btn btn-verde">Abrir Documentación</a>
+            </div>
+
+            <div class="tarjeta" style="border: 1px solid var(--exito);">
+                <div>
+                    <span class="etiqueta" style="color: var(--exito);">APLICACIÓN WEB</span>
+                    <h3>RiodontecService</h3>
+                    <p>Proyecto final desplegado para el cliente (Catálogo y Servicios).</p>
+                </div>
+                <a href="https://fabricioquillupangui1.github.io/examenfinal_pva/" target="_blank" class="btn btn-verde">Ir a la Web</a>
+            </div>
+
+        </div>
+
+        <section class="seccion-videos">
+            <h2 style="margin-bottom: 20px; font-size: 1.4rem; color: var(--secundario);">Biblioteca de Videos (Seleccionar para ver)</h2>
+            <div class="grid-biblioteca">
+                <div class="lista-reproduccion">
+                    <div class="item-video"><a href="https://drive.google.com/file/d/15FVqpBPP9jeUe7Jluji94yOcqyPRi9ci" target="_blank">1. Sentencias de Control</a></div>
+                    <div class="item-video"><a href="https://drive.google.com/file/d/1LaGQxuMkoEJEbMt3toYQ6VCt734SA6y1" target="_blank">2. Funciones</a></div>
+                    <div class="item-video"><a href="https://drive.google.com/file/d/1VHHiRueso4xghHzp52tkZzH6buXzMik8" target="_blank">3. Programación OO</a></div>
+                    <div class="item-video"><a href="https://drive.google.com/file/d/1pgpw0UoFal6Wl5mBnWxlsShFWMyRelFa" target="_blank">4. Calculadora</a></div>
+                    <div class="item-video"><a href="https://drive.google.com/file/d/1XDroi4HULqQqsQLbcR9UkLvN3Mvy8U20" target="_blank">5. Prototipado Figma</a></div>
+                    <div class="item-video"><a href="https://drive.google.com/file/d/1AunK66BgEMo3pHwryYHtVugXGbE5BxlB/view?usp=sharing" target="_blank">6. Consumo APIs (Retrofit)</a></div>
+                    <div class="item-video"><a href="https://www.youtube.com/watch?v=OZcmCXLGHBw" target="_blank">7. Web Riodontecservice</a></div>
+                    <div class="item-video"><a href="https://drive.google.com/file/d/1ew64GjLkCU952dreE6Oet3HgGXR4b469/view?usp=drive_link" target="_blank">8. Firebase, Login y Splash</a></div>
+                    <div class="item-video"><a href="https://drive.google.com/file/d/1KnoFI2A-1Lc-Ejx9Od_ABlW8QYX3HKJ_/view?usp=sharing" target="_blank">9. Verificación de Datos</a></div>
+                    <div class="item-video"><a href="https://drive.google.com/file/d/11-rgOvlMytPiGG3YmyT6_d5JAnVhbuX-/" target="_blank">10. Unión de Aplicaciones</a></div>
+                </div>
+                <div class="visor-estatico">
+                    <div>
+                        <p style="color: var(--secundario); font-weight: bold; margin-bottom: 10px;">REPRODUCTOR EXTERNO</p>
+                        <p style="font-size: 0.85rem; color: #94a3b8;">Al seleccionar un video, este se abrirá en una ventana nueva de Google Drive o YouTube para garantizar la máxima resolución.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer style="text-align: center; padding: 60px; color: #475569; font-size: 0.8rem;">
+        &copy; 2026 Fabricio Quillupangui | Desarrollo de Aplicaciones PVA
+    </footer>
+
+</body>
+</html>
